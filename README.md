@@ -121,6 +121,21 @@ exit code ≠ 0 if any note failed
 
 Claude is called only at the `ask()` step. Every other step is plain Python and gives the same result every time.
 
+**In plain words:** each note goes in as text and comes out as a checked report. Claude does only the judging. Python does every other step and checks Claude's work.
+
+1. **Read the inputs:** Python loads the 10 rules and the notes, one note at a time.
+2. **Ask Claude:** Python sends the rules and one note, and Claude answers on a fixed form.
+3. **Claude's answer:** for each of the 10 rules, Claude gives a pass, partial, fail or doesn't-apply verdict, quotes from the note as proof, and a one-line reason.
+4. **Python checks the answer:**
+   - Is every quote really in the note, word for word?
+   - Are all 10 rules answered?
+   - Did the answer break any rule of the format?
+5. **If something's wrong:** Python tells Claude exactly what broke and asks once more. If it's still wrong, that note is marked failed and the other notes carry on.
+6. **Overall verdict:** Python works out pass, partial or fail with a fixed rule. Claude never decides this.
+7. **Write the output:** one report file per note, plus a single file with all of them.
+
+**Why this split:** Claude handles reading and judgment. Python handles anything checkable, so a made-up quote or a wrong label can't reach a report.
+
 ## Function reference
 
 **`checker.py`: the command-line runner**
