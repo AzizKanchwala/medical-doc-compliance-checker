@@ -82,6 +82,106 @@ tests/              Offline unit tests and acceptance tests on the reports
 - **No unverified quote reaches a report.** A bad answer is either fixed on retry or the note is reported as failed.
 - **The overall status is never left to the model.** It is computed from the per-standard results by a fixed rule.
 
+## End-to-end flow: from input to report
+
+Running `python checker.py visit_summaries/ --backend claude-code` goes through these steps:
+
+```
+visit_summaries/*.md  +  standards.json
+        │
+        ▼
+checker.main()                          parse the command line, load standards.json, pick the backend
+        │   make_api_asker()            ─┐ build the function that talks to Claude:
+        │   make_claude_code_asker()    ─┘ API key (Option A) or Claude login (Option B)
+        ▼
+checker.load_documents()                list the .md / .txt notes to check (one file or a whole folder)
+        │
+        ▼   for each note ─────────────────────────────────────────────────────────────┐
+checker.assess()                                                                       │
+        │   prompt.build_user_message()   standards + the note → the question for Claude
+        │   prompt.output_schema()        the exact JSON shape Claude must answer in
+        ▼                                                                              │
+   ask()  ──►  Claude  (prompt.SYSTEM_PROMPT)  ──►  10 results: status, quotes, explanation
+        │                                                                              │
+        ▼                                                                              │
+rules.validate()                         every quote verbatim (rules.quote_in_source)? │
+        │                                all 10 standards? S10 binary? N/A only on S08?│
+        ├── problems found ──► prompt.build_retry_message() ──► ask() once more        │
+        │                       still broken ──► note reported as FAILED, batch goes on│
+        ▼ valid                                                                        │
+rules.overall_status()                   fixed rule → compliant / partially / non      │
+        │                                                                              │
+        ▼                                                                              │
+outputs/VISIT_00X.json                   one report per note  ◄────────────────────────┘
+        │
+        ▼
+outputs/all_results.json                 every successful report in one file
+exit code ≠ 0 if any note failed
+```
+
+Claude is called only at the `ask()` step. Every other step is plain Python and gives the same result every time.
+
+## Function reference
+
+**`checker.py`: the command-line runner**
+
+| Function | What it does |
+|---|---|
+| `main()` | Reads the command line, loads the standards, checks every note, and writes the reports. |
+| `load_documents(path)` | Returns the note files to check: the one file given, or every `.md`/`.txt` file in a folder. |
+| `make_api_asker()` | Builds the function that sends a note to Claude using an API key (Option A). |
+| `make_claude_code_asker()` | Builds the function that sends a note to Claude using your Claude login, with no tools and no local files (Option B). |
+| `run(prompt, standard_ids)` *(inside `make_claude_code_asker`)* | Runs one locked-down Claude session in an empty temp folder and returns its final answer. |
+| `ask(messages, standard_ids)` *(one per backend)* | Sends the conversation to Claude and returns its 10 results, plus its reply for a possible retry. |
+| `assess(ask, doc, standards)` | Checks one note from start to finish: asks Claude, validates, retries once if needed, and builds the report. |
+
+**`prompt.py`: everything Claude is told**
+
+| Function / constant | What it does |
+|---|---|
+| `SYSTEM_PROMPT` | The standing instructions: what each label means, how to read the note, and how to quote evidence. |
+| `build_user_message(doc_id, text, standards)` | Combines the standards and one note into the question sent to Claude. |
+| `build_retry_message(problems)` | Tells Claude exactly which rules its answer broke and asks for a corrected answer. |
+| `output_schema(standard_ids)` | Defines the exact JSON shape Claude must answer in, so it can't invent labels or fields. |
+
+**`rules.py`: the checks that need no AI**
+
+| Function | What it does |
+|---|---|
+| `normalise(text)` | Lowercases text, collapses spaces, and turns curly quotes and long dashes into plain ones, so quotes compare fairly. |
+| `quote_in_source(quote, source)` | Returns true only if the quote appears word for word in the note. |
+| `validate(results, standards, source)` | Lists every rule Claude's answer breaks. An empty list means the answer is valid. |
+| `overall_status(results, standards)` | Combines the 10 per-standard results into one overall status, using the fixed rule. |
+
+**`tests/test_rules.py`: offline tests of `rules.py`**
+
+| Function | What it does |
+|---|---|
+| `result(sid, status, evidence)` | Makes one fake per-standard result for a test. |
+| `all_compliant()` | Makes a full set of 10 fake results, all compliant. |
+| `with_status(sid, status)` | The same full set, with one standard's status changed. |
+| `test_exact_quote_found` | A real quote from the note is accepted. |
+| `test_quote_tolerates_symbols_case_and_spacing` | Different case and extra spaces don't make a real quote fail. |
+| `test_paraphrase_rejected` | A reworded quote is rejected. |
+| `test_empty_quote_rejected` | A blank quote is rejected. |
+| `test_all_compliant_is_compliant` | All compliant gives an overall `compliant`. |
+| `test_not_applicable_is_ignored` | A "doesn't apply" result doesn't lower the overall status. |
+| `test_partial_gives_partial` | One partial result gives an overall `partially_compliant`. |
+| `test_mandatory_failure_gives_non_compliant` | One failed mandatory standard gives an overall `non_compliant`. |
+| `test_contradiction_gives_non_compliant` | A contradiction (S10) gives an overall `non_compliant`. |
+| `test_optional_failure_gives_partial` | A failed optional standard (S08) gives an overall `partially_compliant`. |
+| `test_valid_answer_has_no_problems` | A correct answer passes validation with no problems. |
+| `test_rule_breaks_are_caught` | Each kind of broken answer is caught: missing standard, made-up quote, compliant with no quote, N/A in the wrong place, S10 not binary, S10 with one quote. |
+
+**`tests/test_outputs.py`: acceptance tests on the generated reports**
+
+| Function | What it does |
+|---|---|
+| `report(doc_id)` | Loads one generated report from `outputs/`. |
+| `test_overall` | Each note's overall status matches what we expect. |
+| `test_key_standard` | The key per-standard calls match what we expect (for example, VISIT_004 S10 is `non_compliant`). |
+| `test_every_quote_is_verbatim` | Every quote in every report really appears in its note. |
+
 ## Output format
 
 ```json
