@@ -1,0 +1,91 @@
+{
+  "document_id": "VISIT_002",
+  "source_file": "visit_summaries/VISIT_002.md",
+  "overall_status": "non_compliant",
+  "results": [
+    {
+      "standard_id": "S01",
+      "status": "compliant",
+      "evidence": [
+        "Chief complaint: Painful urination for two days."
+      ],
+      "explanation": "The reason for the visit is clearly documented."
+    },
+    {
+      "standard_id": "S02",
+      "status": "compliant",
+      "evidence": [
+        "Reports burning during urination and increased urinary frequency since yesterday. No flank pain reported."
+      ],
+      "explanation": "The note records the symptoms, when they started, and a pertinent negative. The onset conflict with the chief complaint is covered under S10."
+    },
+    {
+      "standard_id": "S03",
+      "status": "compliant",
+      "evidence": [
+        "Relevant medical history: Type 2 diabetes."
+      ],
+      "explanation": "A relevant past medical condition is documented."
+    },
+    {
+      "standard_id": "S04",
+      "status": "compliant",
+      "evidence": [
+        "Allergies: No known allergies."
+      ],
+      "explanation": "The note explicitly states that the patient has no known allergies."
+    },
+    {
+      "standard_id": "S05",
+      "status": "compliant",
+      "evidence": [
+        "Abdomen soft and non-tender.",
+        "No costovertebral angle tenderness documented."
+      ],
+      "explanation": "Relevant abdominal examination findings are documented. The wording on costovertebral angle tenderness does not make clear whether it was checked and found absent or simply not recorded."
+    },
+    {
+      "standard_id": "S06",
+      "status": "compliant",
+      "evidence": [
+        "Assessment: Suspected uncomplicated urinary tract infection."
+      ],
+      "explanation": "A working assessment is clearly stated."
+    },
+    {
+      "standard_id": "S07",
+      "status": "compliant",
+      "evidence": [
+        "Urine sample requested for laboratory testing. Start treatment after results are reviewed."
+      ],
+      "explanation": "A management plan with a test and a treatment approach is documented. Its conflict with the medication entry is covered under S10."
+    },
+    {
+      "standard_id": "S08",
+      "status": "partially_compliant",
+      "evidence": [
+        "Medications: Nitrofurantoin prescribed."
+      ],
+      "explanation": "The prescribed medication is named, but its dose and its frequency or duration are not documented."
+    },
+    {
+      "standard_id": "S09",
+      "status": "compliant",
+      "evidence": [
+        "Clinic will contact the patient with test results. Seek care sooner if fever, vomiting, or worsening pain develops."
+      ],
+      "explanation": "The note documents how the patient will get results and when to seek care sooner."
+    },
+    {
+      "standard_id": "S10",
+      "status": "non_compliant",
+      "evidence": [
+        "Painful urination for two days.",
+        "since yesterday",
+        "Start treatment after results are reviewed.",
+        "Nitrofurantoin prescribed."
+      ],
+      "explanation": "The chief complaint gives a two-day duration but the history says symptoms began yesterday. The plan delays treatment until results are reviewed, but the medication section says nitrofurantoin was already prescribed."
+    }
+  ]
+}

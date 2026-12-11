@@ -1,0 +1,85 @@
+{
+  "document_id": "VISIT_006",
+  "source_file": "visit_summaries/VISIT_006.md",
+  "overall_status": "non_compliant",
+  "results": [
+    {
+      "standard_id": "S01",
+      "status": "compliant",
+      "evidence": [
+        "Chief complaint: Intermittent lower back discomfort for three weeks."
+      ],
+      "explanation": "The reason for the visit is clearly documented."
+    },
+    {
+      "standard_id": "S02",
+      "status": "compliant",
+      "evidence": [
+        "Intermittent lower back discomfort for three weeks.",
+        "Dull lower back discomfort, worse after prolonged sitting. No leg weakness reported."
+      ],
+      "explanation": "The history gives the duration, character, aggravating factor and a relevant negative, which is enough detail."
+    },
+    {
+      "standard_id": "S03",
+      "status": "compliant",
+      "evidence": [
+        "Relevant medical history: No relevant medical history reported."
+      ],
+      "explanation": "The note explicitly says no relevant medical history was reported."
+    },
+    {
+      "standard_id": "S04",
+      "status": "non_compliant",
+      "evidence": null,
+      "explanation": "The note says \"Allergy status not recorded\", which counts as absent. No known allergies and no statement of no known allergies are documented."
+    },
+    {
+      "standard_id": "S05",
+      "status": "compliant",
+      "evidence": [
+        "Examination deferred; patient was unable to remain for the examination."
+      ],
+      "explanation": "The note explicitly says the examination was not performed and gives the reason."
+    },
+    {
+      "standard_id": "S06",
+      "status": "compliant",
+      "evidence": [
+        "Assessment: Mechanical lower back pain is considered."
+      ],
+      "explanation": "The clinician's working assessment is clearly stated."
+    },
+    {
+      "standard_id": "S07",
+      "status": "partially_compliant",
+      "evidence": [
+        "Plan: Imaging may be considered. Patient advised to contact the clinic."
+      ],
+      "explanation": "A plan is recorded, but it is non-committal: imaging is only 'may be considered' and there is no clear management or treatment decision."
+    },
+    {
+      "standard_id": "S08",
+      "status": "not_applicable",
+      "evidence": [
+        "Medications: No medication prescribed."
+      ],
+      "explanation": "No medication was prescribed or changed."
+    },
+    {
+      "standard_id": "S09",
+      "status": "partially_compliant",
+      "evidence": [
+        "Patient advised to contact the clinic.",
+        "Follow-up: Not documented."
+      ],
+      "explanation": "The follow-up section says follow-up was not documented. The only related advice is to contact the clinic, with no timeframe or circumstances for doing so."
+    },
+    {
+      "standard_id": "S10",
+      "status": "compliant",
+      "evidence": null,
+      "explanation": "No material contradictions between sections were found."
+    }
+  ]
+}

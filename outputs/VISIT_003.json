@@ -1,0 +1,76 @@
+{
+  "document_id": "VISIT_003",
+  "source_file": "visit_summaries/VISIT_003.md",
+  "overall_status": "non_compliant",
+  "results": [
+    {
+      "standard_id": "S01",
+      "status": "compliant",
+      "evidence": [
+        "Chief complaint: Headache."
+      ],
+      "explanation": "The note states the reason for the visit."
+    },
+    {
+      "standard_id": "S02",
+      "status": "compliant",
+      "evidence": [
+        "Headache started this morning.",
+        "Patient describes a mild pressure-like sensation."
+      ],
+      "explanation": "The note records when the headache started, what it feels like and how severe it is, which is an adequate history."
+    },
+    {
+      "standard_id": "S03",
+      "status": "non_compliant",
+      "evidence": null,
+      "explanation": "The note has no past medical or surgical history and no statement that none was reported."
+    },
+    {
+      "standard_id": "S04",
+      "status": "non_compliant",
+      "evidence": null,
+      "explanation": "The note does not record allergy status, and there is no 'no known allergies' statement."
+    },
+    {
+      "standard_id": "S05",
+      "status": "non_compliant",
+      "evidence": null,
+      "explanation": "The note has no examination findings and no statement that an examination was skipped, with a reason."
+    },
+    {
+      "standard_id": "S06",
+      "status": "compliant",
+      "evidence": [
+        "Assessment: Headache, unspecified."
+      ],
+      "explanation": "The note clearly states an assessment."
+    },
+    {
+      "standard_id": "S07",
+      "status": "compliant",
+      "evidence": [
+        "Plan: Encourage hydration and rest."
+      ],
+      "explanation": "The note records a management plan in the form of advice."
+    },
+    {
+      "standard_id": "S08",
+      "status": "not_applicable",
+      "evidence": null,
+      "explanation": "The note does not record any medication being prescribed or changed."
+    },
+    {
+      "standard_id": "S09",
+      "status": "non_compliant",
+      "evidence": null,
+      "explanation": "The note has no follow-up arrangements, no advice on when or how to seek further care, and no statement that follow-up isn't needed."
+    },
+    {
+      "standard_id": "S10",
+      "status": "compliant",
+      "evidence": null,
+      "explanation": "No material contradictions were found between the sections."
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "document_id": "VISIT_001",
+  "source_file": "visit_summaries/VISIT_001.md",
+  "overall_status": "compliant",
+  "results": [
+    {
+      "standard_id": "S01",
+      "status": "compliant",
+      "evidence": [
+        "Chief complaint: Cough and sore throat for four days."
+      ],
+      "explanation": "The reason for the visit is clearly documented."
+    },
+    {
+      "standard_id": "S02",
+      "status": "compliant",
+      "evidence": [
+        "Dry cough began four days ago, with sore throat and mild fatigue. Symptoms are gradually improving.",
+        "Patient denies shortness of breath and chest pain."
+      ],
+      "explanation": "Onset, symptoms, progression and pertinent negatives are documented."
+    },
+    {
+      "standard_id": "S03",
+      "status": "compliant",
+      "evidence": [
+        "History of seasonal allergic rhinitis. No prior surgeries reported."
+      ],
+      "explanation": "Relevant past medical history is documented, and the note states that no prior surgeries were reported."
+    },
+    {
+      "standard_id": "S04",
+      "status": "compliant",
+      "evidence": [
+        "No known drug allergies reported."
+      ],
+      "explanation": "The note explicitly states that no known drug allergies were reported."
+    },
+    {
+      "standard_id": "S05",
+      "status": "compliant",
+      "evidence": [
+        "Temperature 37.1 °C. Throat mildly erythematous. Lungs clear to auscultation."
+      ],
+      "explanation": "Relevant examination findings are documented."
+    },
+    {
+      "standard_id": "S06",
+      "status": "compliant",
+      "evidence": [
+        "Assessment: Acute upper respiratory tract infection."
+      ],
+      "explanation": "The clinician's assessment is clearly stated."
+    },
+    {
+      "standard_id": "S07",
+      "status": "compliant",
+      "evidence": [
+        "Plan: Supportive care, fluids, and rest. No antibiotic treatment indicated in this visit note."
+      ],
+      "explanation": "A management plan of supportive care is documented."
+    },
+    {
+      "standard_id": "S08",
+      "status": "not_applicable",
+      "evidence": [
+        "Medications: No medication prescribed."
+      ],
+      "explanation": "No medication was prescribed or changed, so this standard does not apply."
+    },
+    {
+      "standard_id": "S09",
+      "status": "compliant",
+      "evidence": [
+        "Return for reassessment if symptoms worsen or do not improve within one week; seek urgent care for breathing difficulty."
+      ],
+      "explanation": "The note documents when to return and when to seek urgent care."
+    },
+    {
+      "standard_id": "S10",
+      "status": "compliant",
+      "evidence": null,
+      "explanation": "No material contradictions were found between sections. The allergic rhinitis history and the 'No known drug allergies' statement cover different things, so they do not conflict."
+    }
+  ]
+}

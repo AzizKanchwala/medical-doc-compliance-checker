@@ -1,0 +1,64 @@
+{
+  "standards": [
+    {
+      "standard_id": "S01",
+      "name": "Chief complaint",
+      "requirement": "The reason for the visit or the patient's main concern is documented.",
+      "mandatory": true
+    },
+    {
+      "standard_id": "S02",
+      "name": "History of present illness",
+      "requirement": "Relevant details about the current problem are documented, such as onset, duration, symptoms, or progression. Do not require every example if the note contains an adequate history.",
+      "mandatory": true
+    },
+    {
+      "standard_id": "S03",
+      "name": "Relevant medical history",
+      "requirement": "Relevant past medical conditions, surgical history, or an explicit statement that no relevant history was reported is documented.",
+      "mandatory": true
+    },
+    {
+      "standard_id": "S04",
+      "name": "Allergies",
+      "requirement": "Allergy status is documented, including known allergies or an explicit statement that no known allergies were reported.",
+      "mandatory": true
+    },
+    {
+      "standard_id": "S05",
+      "name": "Physical examination",
+      "requirement": "Relevant examination findings are documented, or the note explicitly states that no physical examination was performed and why, where appropriate.",
+      "mandatory": true
+    },
+    {
+      "standard_id": "S06",
+      "name": "Assessment / diagnosis",
+      "requirement": "The clinician's assessment or diagnosis is documented. A clearly stated assessment counts even if it is not labelled 'Diagnosis'.",
+      "mandatory": true
+    },
+    {
+      "standard_id": "S07",
+      "name": "Treatment / management plan",
+      "requirement": "A plan for treatment or management is documented, including advice, tests, referrals, or a clear statement that no treatment is required.",
+      "mandatory": true
+    },
+    {
+      "standard_id": "S08",
+      "name": "Medication details",
+      "requirement": "If a medication is prescribed or changed, its name, dose, route (when relevant), and frequency/duration (when specified by the applicable local standard) are documented. If no medication is prescribed, mark not_applicable.",
+      "mandatory": false
+    },
+    {
+      "standard_id": "S09",
+      "name": "Follow-up / safety-netting",
+      "requirement": "Follow-up arrangements or advice on when/how to seek further care is documented. An explicit statement that no follow-up is required can satisfy this standard.",
+      "mandatory": true
+    },
+    {
+      "standard_id": "S10",
+      "name": "Internal consistency",
+      "requirement": "The note does not contain material contradictions between sections. Flag apparent contradictions with the conflicting evidence; do not resolve them by guessing.",
+      "mandatory": true
+    }
+  ]
+}

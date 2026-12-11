@@ -1,0 +1,85 @@
+{
+  "document_id": "VISIT_005",
+  "source_file": "visit_summaries/VISIT_005.md",
+  "overall_status": "compliant",
+  "results": [
+    {
+      "standard_id": "S01",
+      "status": "compliant",
+      "evidence": [
+        "Reason for visit: Review of a skin rash on the left forearm."
+      ],
+      "explanation": "The note gives the reason for the visit: a rash on the left forearm."
+    },
+    {
+      "standard_id": "S02",
+      "status": "compliant",
+      "evidence": [
+        "Rash appeared five days ago after gardening. It is mildly itchy and has not spread. No fever."
+      ],
+      "explanation": "The history covers onset, duration, the likely trigger, symptoms, progression and a relevant negative (no fever)."
+    },
+    {
+      "standard_id": "S03",
+      "status": "compliant",
+      "evidence": [
+        "Patient reports no significant medical or surgical history."
+      ],
+      "explanation": "The note clearly states that the patient has no significant medical or surgical history."
+    },
+    {
+      "standard_id": "S04",
+      "status": "compliant",
+      "evidence": [
+        "No known allergies reported."
+      ],
+      "explanation": "Allergy status is recorded as no known allergies."
+    },
+    {
+      "standard_id": "S05",
+      "status": "compliant",
+      "evidence": [
+        "A small, localized red patch is present on the left forearm. No discharge or surrounding swelling."
+      ],
+      "explanation": "The note records relevant findings from examining the affected area."
+    },
+    {
+      "standard_id": "S06",
+      "status": "compliant",
+      "evidence": [
+        "Impression: Localized contact dermatitis."
+      ],
+      "explanation": "The clinician's assessment is stated under the heading 'Impression'."
+    },
+    {
+      "standard_id": "S07",
+      "status": "compliant",
+      "evidence": [
+        "Avoid the suspected trigger; use a cool compress. No prescription issued."
+      ],
+      "explanation": "The plan gives clear advice and says no prescription was issued."
+    },
+    {
+      "standard_id": "S08",
+      "status": "not_applicable",
+      "evidence": [
+        "No prescription issued."
+      ],
+      "explanation": "No medication was prescribed or changed."
+    },
+    {
+      "standard_id": "S09",
+      "status": "compliant",
+      "evidence": [
+        "Arrange a review if the rash spreads or has not improved in seven days."
+      ],
+      "explanation": "The note gives safety-netting advice, with clear triggers and a timeframe for coming back."
+    },
+    {
+      "standard_id": "S10",
+      "status": "compliant",
+      "evidence": null,
+      "explanation": "No material contradictions between sections were found."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "document_id": "VISIT_004",
+  "source_file": "visit_summaries/VISIT_004.md",
+  "overall_status": "non_compliant",
+  "results": [
+    {
+      "standard_id": "S01",
+      "status": "compliant",
+      "evidence": [
+        "Chief complaint: Fever and body aches."
+      ],
+      "explanation": "The reason for the visit is clearly documented."
+    },
+    {
+      "standard_id": "S02",
+      "status": "compliant",
+      "evidence": [
+        "Patient reports fever up to 38.5 °C since yesterday and chills."
+      ],
+      "explanation": "The history gives the onset, the highest temperature and the symptoms that came with it."
+    },
+    {
+      "standard_id": "S03",
+      "status": "compliant",
+      "evidence": [
+        "Relevant medical history: Asthma."
+      ],
+      "explanation": "A relevant past medical condition is documented."
+    },
+    {
+      "standard_id": "S04",
+      "status": "compliant",
+      "evidence": [
+        "Allergies: No known allergies reported."
+      ],
+      "explanation": "The note explicitly states that no known allergies were reported."
+    },
+    {
+      "standard_id": "S05",
+      "status": "compliant",
+      "evidence": [
+        "Physical examination: Temperature 38.2 °C. No respiratory distress noted."
+      ],
+      "explanation": "Relevant examination findings are documented, including temperature and breathing status."
+    },
+    {
+      "standard_id": "S06",
+      "status": "compliant",
+      "evidence": [
+        "Assessment: Acute viral syndrome."
+      ],
+      "explanation": "The clinician's assessment is clearly stated."
+    },
+    {
+      "standard_id": "S07",
+      "status": "compliant",
+      "evidence": [
+        "Plan: Supportive care and oral fluids."
+      ],
+      "explanation": "A management plan is documented."
+    },
+    {
+      "standard_id": "S08",
+      "status": "not_applicable",
+      "evidence": [
+        "Medications: No medication prescribed."
+      ],
+      "explanation": "No medication was prescribed or changed, so this standard does not apply."
+    },
+    {
+      "standard_id": "S09",
+      "status": "compliant",
+      "evidence": [
+        "Follow up with the clinic if symptoms persist beyond three days; seek urgent care for breathing difficulty."
+      ],
+      "explanation": "The note gives follow-up timing and says when to seek urgent care."
+    },
+    {
+      "standard_id": "S10",
+      "status": "non_compliant",
+      "evidence": [
+        "Patient reports fever up to 38.5 °C since yesterday and chills.",
+        "Review of systems: Patient denies fever and chills."
+      ],
+      "explanation": "The history says the patient reports fever and chills, but the review of systems says the patient denies them. The exam also records a temperature of 38.2 °C."
+    }
+  ]
+}

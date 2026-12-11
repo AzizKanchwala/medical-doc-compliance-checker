@@ -1,0 +1,513 @@
+[
+  {
+    "document_id": "VISIT_001",
+    "source_file": "visit_summaries/VISIT_001.md",
+    "overall_status": "compliant",
+    "results": [
+      {
+        "standard_id": "S01",
+        "status": "compliant",
+        "evidence": [
+          "Chief complaint: Cough and sore throat for four days."
+        ],
+        "explanation": "The reason for the visit is clearly documented."
+      },
+      {
+        "standard_id": "S02",
+        "status": "compliant",
+        "evidence": [
+          "Dry cough began four days ago, with sore throat and mild fatigue. Symptoms are gradually improving.",
+          "Patient denies shortness of breath and chest pain."
+        ],
+        "explanation": "Onset, symptoms, progression and pertinent negatives are documented."
+      },
+      {
+        "standard_id": "S03",
+        "status": "compliant",
+        "evidence": [
+          "History of seasonal allergic rhinitis. No prior surgeries reported."
+        ],
+        "explanation": "Relevant past medical history is documented, and the note states that no prior surgeries were reported."
+      },
+      {
+        "standard_id": "S04",
+        "status": "compliant",
+        "evidence": [
+          "No known drug allergies reported."
+        ],
+        "explanation": "The note explicitly states that no known drug allergies were reported."
+      },
+      {
+        "standard_id": "S05",
+        "status": "compliant",
+        "evidence": [
+          "Temperature 37.1 °C. Throat mildly erythematous. Lungs clear to auscultation."
+        ],
+        "explanation": "Relevant examination findings are documented."
+      },
+      {
+        "standard_id": "S06",
+        "status": "compliant",
+        "evidence": [
+          "Assessment: Acute upper respiratory tract infection."
+        ],
+        "explanation": "The clinician's assessment is clearly stated."
+      },
+      {
+        "standard_id": "S07",
+        "status": "compliant",
+        "evidence": [
+          "Plan: Supportive care, fluids, and rest. No antibiotic treatment indicated in this visit note."
+        ],
+        "explanation": "A management plan of supportive care is documented."
+      },
+      {
+        "standard_id": "S08",
+        "status": "not_applicable",
+        "evidence": [
+          "Medications: No medication prescribed."
+        ],
+        "explanation": "No medication was prescribed or changed, so this standard does not apply."
+      },
+      {
+        "standard_id": "S09",
+        "status": "compliant",
+        "evidence": [
+          "Return for reassessment if symptoms worsen or do not improve within one week; seek urgent care for breathing difficulty."
+        ],
+        "explanation": "The note documents when to return and when to seek urgent care."
+      },
+      {
+        "standard_id": "S10",
+        "status": "compliant",
+        "evidence": null,
+        "explanation": "No material contradictions were found between sections. The allergic rhinitis history and the 'No known drug allergies' statement cover different things, so they do not conflict."
+      }
+    ]
+  },
+  {
+    "document_id": "VISIT_002",
+    "source_file": "visit_summaries/VISIT_002.md",
+    "overall_status": "non_compliant",
+    "results": [
+      {
+        "standard_id": "S01",
+        "status": "compliant",
+        "evidence": [
+          "Chief complaint: Painful urination for two days."
+        ],
+        "explanation": "The reason for the visit is clearly documented."
+      },
+      {
+        "standard_id": "S02",
+        "status": "compliant",
+        "evidence": [
+          "Reports burning during urination and increased urinary frequency since yesterday. No flank pain reported."
+        ],
+        "explanation": "The note records the symptoms, when they started, and a pertinent negative. The onset conflict with the chief complaint is covered under S10."
+      },
+      {
+        "standard_id": "S03",
+        "status": "compliant",
+        "evidence": [
+          "Relevant medical history: Type 2 diabetes."
+        ],
+        "explanation": "A relevant past medical condition is documented."
+      },
+      {
+        "standard_id": "S04",
+        "status": "compliant",
+        "evidence": [
+          "Allergies: No known allergies."
+        ],
+        "explanation": "The note explicitly states that the patient has no known allergies."
+      },
+      {
+        "standard_id": "S05",
+        "status": "compliant",
+        "evidence": [
+          "Abdomen soft and non-tender.",
+          "No costovertebral angle tenderness documented."
+        ],
+        "explanation": "Relevant abdominal examination findings are documented. The wording on costovertebral angle tenderness does not make clear whether it was checked and found absent or simply not recorded."
+      },
+      {
+        "standard_id": "S06",
+        "status": "compliant",
+        "evidence": [
+          "Assessment: Suspected uncomplicated urinary tract infection."
+        ],
+        "explanation": "A working assessment is clearly stated."
+      },
+      {
+        "standard_id": "S07",
+        "status": "compliant",
+        "evidence": [
+          "Urine sample requested for laboratory testing. Start treatment after results are reviewed."
+        ],
+        "explanation": "A management plan with a test and a treatment approach is documented. Its conflict with the medication entry is covered under S10."
+      },
+      {
+        "standard_id": "S08",
+        "status": "partially_compliant",
+        "evidence": [
+          "Medications: Nitrofurantoin prescribed."
+        ],
+        "explanation": "The prescribed medication is named, but its dose and its frequency or duration are not documented."
+      },
+      {
+        "standard_id": "S09",
+        "status": "compliant",
+        "evidence": [
+          "Clinic will contact the patient with test results. Seek care sooner if fever, vomiting, or worsening pain develops."
+        ],
+        "explanation": "The note documents how the patient will get results and when to seek care sooner."
+      },
+      {
+        "standard_id": "S10",
+        "status": "non_compliant",
+        "evidence": [
+          "Painful urination for two days.",
+          "since yesterday",
+          "Start treatment after results are reviewed.",
+          "Nitrofurantoin prescribed."
+        ],
+        "explanation": "The chief complaint gives a two-day duration but the history says symptoms began yesterday. The plan delays treatment until results are reviewed, but the medication section says nitrofurantoin was already prescribed."
+      }
+    ]
+  },
+  {
+    "document_id": "VISIT_003",
+    "source_file": "visit_summaries/VISIT_003.md",
+    "overall_status": "non_compliant",
+    "results": [
+      {
+        "standard_id": "S01",
+        "status": "compliant",
+        "evidence": [
+          "Chief complaint: Headache."
+        ],
+        "explanation": "The note states the reason for the visit."
+      },
+      {
+        "standard_id": "S02",
+        "status": "compliant",
+        "evidence": [
+          "Headache started this morning.",
+          "Patient describes a mild pressure-like sensation."
+        ],
+        "explanation": "The note records when the headache started, what it feels like and how severe it is, which is an adequate history."
+      },
+      {
+        "standard_id": "S03",
+        "status": "non_compliant",
+        "evidence": null,
+        "explanation": "The note has no past medical or surgical history and no statement that none was reported."
+      },
+      {
+        "standard_id": "S04",
+        "status": "non_compliant",
+        "evidence": null,
+        "explanation": "The note does not record allergy status, and there is no 'no known allergies' statement."
+      },
+      {
+        "standard_id": "S05",
+        "status": "non_compliant",
+        "evidence": null,
+        "explanation": "The note has no examination findings and no statement that an examination was skipped, with a reason."
+      },
+      {
+        "standard_id": "S06",
+        "status": "compliant",
+        "evidence": [
+          "Assessment: Headache, unspecified."
+        ],
+        "explanation": "The note clearly states an assessment."
+      },
+      {
+        "standard_id": "S07",
+        "status": "compliant",
+        "evidence": [
+          "Plan: Encourage hydration and rest."
+        ],
+        "explanation": "The note records a management plan in the form of advice."
+      },
+      {
+        "standard_id": "S08",
+        "status": "not_applicable",
+        "evidence": null,
+        "explanation": "The note does not record any medication being prescribed or changed."
+      },
+      {
+        "standard_id": "S09",
+        "status": "non_compliant",
+        "evidence": null,
+        "explanation": "The note has no follow-up arrangements, no advice on when or how to seek further care, and no statement that follow-up isn't needed."
+      },
+      {
+        "standard_id": "S10",
+        "status": "compliant",
+        "evidence": null,
+        "explanation": "No material contradictions were found between the sections."
+      }
+    ]
+  },
+  {
+    "document_id": "VISIT_004",
+    "source_file": "visit_summaries/VISIT_004.md",
+    "overall_status": "non_compliant",
+    "results": [
+      {
+        "standard_id": "S01",
+        "status": "compliant",
+        "evidence": [
+          "Chief complaint: Fever and body aches."
+        ],
+        "explanation": "The reason for the visit is clearly documented."
+      },
+      {
+        "standard_id": "S02",
+        "status": "compliant",
+        "evidence": [
+          "Patient reports fever up to 38.5 °C since yesterday and chills."
+        ],
+        "explanation": "The history gives the onset, the highest temperature and the symptoms that came with it."
+      },
+      {
+        "standard_id": "S03",
+        "status": "compliant",
+        "evidence": [
+          "Relevant medical history: Asthma."
+        ],
+        "explanation": "A relevant past medical condition is documented."
+      },
+      {
+        "standard_id": "S04",
+        "status": "compliant",
+        "evidence": [
+          "Allergies: No known allergies reported."
+        ],
+        "explanation": "The note explicitly states that no known allergies were reported."
+      },
+      {
+        "standard_id": "S05",
+        "status": "compliant",
+        "evidence": [
+          "Physical examination: Temperature 38.2 °C. No respiratory distress noted."
+        ],
+        "explanation": "Relevant examination findings are documented, including temperature and breathing status."
+      },
+      {
+        "standard_id": "S06",
+        "status": "compliant",
+        "evidence": [
+          "Assessment: Acute viral syndrome."
+        ],
+        "explanation": "The clinician's assessment is clearly stated."
+      },
+      {
+        "standard_id": "S07",
+        "status": "compliant",
+        "evidence": [
+          "Plan: Supportive care and oral fluids."
+        ],
+        "explanation": "A management plan is documented."
+      },
+      {
+        "standard_id": "S08",
+        "status": "not_applicable",
+        "evidence": [
+          "Medications: No medication prescribed."
+        ],
+        "explanation": "No medication was prescribed or changed, so this standard does not apply."
+      },
+      {
+        "standard_id": "S09",
+        "status": "compliant",
+        "evidence": [
+          "Follow up with the clinic if symptoms persist beyond three days; seek urgent care for breathing difficulty."
+        ],
+        "explanation": "The note gives follow-up timing and says when to seek urgent care."
+      },
+      {
+        "standard_id": "S10",
+        "status": "non_compliant",
+        "evidence": [
+          "Patient reports fever up to 38.5 °C since yesterday and chills.",
+          "Review of systems: Patient denies fever and chills."
+        ],
+        "explanation": "The history says the patient reports fever and chills, but the review of systems says the patient denies them. The exam also records a temperature of 38.2 °C."
+      }
+    ]
+  },
+  {
+    "document_id": "VISIT_005",
+    "source_file": "visit_summaries/VISIT_005.md",
+    "overall_status": "compliant",
+    "results": [
+      {
+        "standard_id": "S01",
+        "status": "compliant",
+        "evidence": [
+          "Reason for visit: Review of a skin rash on the left forearm."
+        ],
+        "explanation": "The note gives the reason for the visit: a rash on the left forearm."
+      },
+      {
+        "standard_id": "S02",
+        "status": "compliant",
+        "evidence": [
+          "Rash appeared five days ago after gardening. It is mildly itchy and has not spread. No fever."
+        ],
+        "explanation": "The history covers onset, duration, the likely trigger, symptoms, progression and a relevant negative (no fever)."
+      },
+      {
+        "standard_id": "S03",
+        "status": "compliant",
+        "evidence": [
+          "Patient reports no significant medical or surgical history."
+        ],
+        "explanation": "The note clearly states that the patient has no significant medical or surgical history."
+      },
+      {
+        "standard_id": "S04",
+        "status": "compliant",
+        "evidence": [
+          "No known allergies reported."
+        ],
+        "explanation": "Allergy status is recorded as no known allergies."
+      },
+      {
+        "standard_id": "S05",
+        "status": "compliant",
+        "evidence": [
+          "A small, localized red patch is present on the left forearm. No discharge or surrounding swelling."
+        ],
+        "explanation": "The note records relevant findings from examining the affected area."
+      },
+      {
+        "standard_id": "S06",
+        "status": "compliant",
+        "evidence": [
+          "Impression: Localized contact dermatitis."
+        ],
+        "explanation": "The clinician's assessment is stated under the heading 'Impression'."
+      },
+      {
+        "standard_id": "S07",
+        "status": "compliant",
+        "evidence": [
+          "Avoid the suspected trigger; use a cool compress. No prescription issued."
+        ],
+        "explanation": "The plan gives clear advice and says no prescription was issued."
+      },
+      {
+        "standard_id": "S08",
+        "status": "not_applicable",
+        "evidence": [
+          "No prescription issued."
+        ],
+        "explanation": "No medication was prescribed or changed."
+      },
+      {
+        "standard_id": "S09",
+        "status": "compliant",
+        "evidence": [
+          "Arrange a review if the rash spreads or has not improved in seven days."
+        ],
+        "explanation": "The note gives safety-netting advice, with clear triggers and a timeframe for coming back."
+      },
+      {
+        "standard_id": "S10",
+        "status": "compliant",
+        "evidence": null,
+        "explanation": "No material contradictions between sections were found."
+      }
+    ]
+  },
+  {
+    "document_id": "VISIT_006",
+    "source_file": "visit_summaries/VISIT_006.md",
+    "overall_status": "non_compliant",
+    "results": [
+      {
+        "standard_id": "S01",
+        "status": "compliant",
+        "evidence": [
+          "Chief complaint: Intermittent lower back discomfort for three weeks."
+        ],
+        "explanation": "The reason for the visit is clearly documented."
+      },
+      {
+        "standard_id": "S02",
+        "status": "compliant",
+        "evidence": [
+          "Intermittent lower back discomfort for three weeks.",
+          "Dull lower back discomfort, worse after prolonged sitting. No leg weakness reported."
+        ],
+        "explanation": "The history gives the duration, character, aggravating factor and a relevant negative, which is enough detail."
+      },
+      {
+        "standard_id": "S03",
+        "status": "compliant",
+        "evidence": [
+          "Relevant medical history: No relevant medical history reported."
+        ],
+        "explanation": "The note explicitly says no relevant medical history was reported."
+      },
+      {
+        "standard_id": "S04",
+        "status": "non_compliant",
+        "evidence": null,
+        "explanation": "The note says \"Allergy status not recorded\", which counts as absent. No known allergies and no statement of no known allergies are documented."
+      },
+      {
+        "standard_id": "S05",
+        "status": "compliant",
+        "evidence": [
+          "Examination deferred; patient was unable to remain for the examination."
+        ],
+        "explanation": "The note explicitly says the examination was not performed and gives the reason."
+      },
+      {
+        "standard_id": "S06",
+        "status": "compliant",
+        "evidence": [
+          "Assessment: Mechanical lower back pain is considered."
+        ],
+        "explanation": "The clinician's working assessment is clearly stated."
+      },
+      {
+        "standard_id": "S07",
+        "status": "partially_compliant",
+        "evidence": [
+          "Plan: Imaging may be considered. Patient advised to contact the clinic."
+        ],
+        "explanation": "A plan is recorded, but it is non-committal: imaging is only 'may be considered' and there is no clear management or treatment decision."
+      },
+      {
+        "standard_id": "S08",
+        "status": "not_applicable",
+        "evidence": [
+          "Medications: No medication prescribed."
+        ],
+        "explanation": "No medication was prescribed or changed."
+      },
+      {
+        "standard_id": "S09",
+        "status": "partially_compliant",
+        "evidence": [
+          "Patient advised to contact the clinic.",
+          "Follow-up: Not documented."
+        ],
+        "explanation": "The follow-up section says follow-up was not documented. The only related advice is to contact the clinic, with no timeframe or circumstances for doing so."
+      },
+      {
+        "standard_id": "S10",
+        "status": "compliant",
+        "evidence": null,
+        "explanation": "No material contradictions between sections were found."
+      }
+    ]
+  }
+]
